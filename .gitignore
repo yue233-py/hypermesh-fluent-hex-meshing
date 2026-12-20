@@ -1,0 +1,15 @@
+# Third-party repos & virtual environments
+CAE-Agent-Hub-main/
+.venv/
+__pycache__/
+*.pyc
+
+# HyperMesh / Fluent temporary logs & session files
+command*.tcl
+batchmesher_config*.cfg
+*.trn
+*.mvw
+*.log
+hmmenu.set
+hwsettings.xml
+nastran.msg
